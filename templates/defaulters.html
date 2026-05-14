@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Defaulters</title>
+</head>
+
+<body>
+
+    <h1>Defaulter List</h1>
+
+    {% for student in defaulters %}
+
+        <h3>
+            {{ student.name }} :
+            {{ student.percentage }}%
+        </h3>
+
+    {% endfor %}
+
+</body>
+
+</html>
